@@ -1,6 +1,8 @@
 """
 Este código acumula  a nuvem de pontos de um LiDAR em tempo real e exibi-os em uma janela 3D usando Open3D.
-em seguida o código idenifica o objeto a ser calculado o volume, segnmenta o objeto e calcula o volume. 
+em seguida o código idenifica o objeto a ser calculado o volume, segnmenta o objeto e calcula o volume.
+Ele faz o cálculo do volume com base natécnica do BoundingBox e através da estabilização do crescimento dela
+que o programa identifica quando ela estabilizou e encerra sua execução concluindo o cálculo do volume. 
 Ao final, o código exibe a nuvem de pontos acumulada, a caixa delimitadora do objeto identificado, as medidas do objeto 
 e o volume estimado, além disso, exibe o tempo de execução e salva a nuvem acumulada em um arquivo PCD.
 """
