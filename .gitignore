@@ -1,0 +1,5 @@
+.vscode/
+*.db
+*.ipch
+rosbags/
+*.bag

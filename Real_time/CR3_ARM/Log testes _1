@@ -1,0 +1,882 @@
+   Alvo Final (Take Box): [476.9154915348662, -43.49726379839605, 204.68016156277147, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 4.2476 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765980361.711479091] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765980364.123760853] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765980365.463531142] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765980367.918302343] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765980370.729419046] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[WARN] [1765980385.817600026] [Controller_CR3]: TIMEOUT: Robô não confirmou chegada.
+[INFO] [1765980385.818802666] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 50921 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765980553.419111485] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765980553.429222369] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765980559.864338803] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 54935 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765981144.799974097] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765981144.809695509] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765981150.637911176] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765981328.056455416] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765981328.058917569] [robotic_sorter]: Start signal received.
+[INFO] [1765981328.061171560] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 39269 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): 
+
+*** MODO SIMULAÇÃO ***
+
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765981564.111654945] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+^C
+Programa interrompido.
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 51413 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765981580.058660843] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765981580.074160777] [Controller_CR3]: Controlador CR3 Pronto!
+^CTraceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/__main__.py", line 71, in <module>
+    cli.main()
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/../debugpy/server/cli.py", line 508, in main
+    run()
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/../debugpy/server/cli.py", line 358, in run_file
+    runpy.run_path(target, run_name="__main__")
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 310, in run_path
+    return _run_module_code(code, init_globals, run_name, pkg_name=pkg_name, script_name=fname)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 127, in _run_module_code
+    _run_code(code, mod_globals, init_globals, mod_name, mod_spec, pkg_name, script_name)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 118, in _run_code
+    exec(code, run_globals)
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py", line 262, in <module>
+    main()
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py", line 89, in main
+    controller_node.inicialPose()
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/Controller_CR3.py", line 67, in inicialPose
+    self.wait_for_arrival(ROBOT_POINTS_DATABASE.get("INITIAL_POSE"), is_joint=True)
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/Controller_CR3.py", line 85, in wait_for_arrival
+    current = self.getAngle() if is_joint else self.getPose()
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/Controller_CR3.py", line 58, in getAngle
+    rclpy.spin_until_future_complete(self, future)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 256, in spin_until_future_complete
+    executor.spin_until_future_complete(future, timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 312, in spin_until_future_complete
+    self.spin_once_until_future_complete(future, timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in spin_once_until_future_complete
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 762, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 745, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 642, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt
+nero-del@nerodel-147:~/myScripts$  ^C
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 38559 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765981883.328458834] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765981883.339036643] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765981888.486218395] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765981910.537974272] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765981910.539507738] [robotic_sorter]: Start signal received.
+[INFO] [1765981910.540647471] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765981919.445059549] [robotic_sorter]: LIDAR: Vol=1.24 | Offset=[0.11, -0.19, 0.31]
+Dados Lidar (Raw): [0.11095785775860142, -0.18977368313232656, 0.3114979412237542]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3115
+   Diff Raw: -44.12 mm
+   Delta Z Final: -55.15 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [538.0229560022858, 205.65157344163393, 147.03962047030728, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.2382 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765981919.447506894] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765981921.789233513] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765981922.881006398] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765981925.375690637] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765981929.659023368] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765981932.604154134] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.24, 0.0, 0.0, 0.0]
+[INFO] [1765981935.084617324] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765981966.739934063] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765981966.741340241] [robotic_sorter]: Start signal received.
+[INFO] [1765981966.742416282] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765981971.399933234] [robotic_sorter]: LIDAR: Vol=4.24 | Offset=[0.04, -0.17, 0.26]
+Dados Lidar (Raw): [0.03789540434339951, -0.16816486933127672, 0.2615841611999591]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2616
+   Diff Raw: 5.80 mm
+   Delta Z Final: 5.80 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [485.5534221824288, 150.40656503667603, 207.98288580004092, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 4.2385 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765981971.402075717] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765981973.712176220] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765981974.932674355] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765981977.326517844] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765981980.143887365] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765981981.685818986] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.24, 4.24, 0.0, 0.0]
+[INFO] [1765981984.174232218] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765982022.531047349] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765982022.532497146] [robotic_sorter]: Start signal received.
+[INFO] [1765982022.533494802] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765982024.342546739] [robotic_sorter]: LIDAR: Vol=7.16 | Offset=[0.06, -0.19, 0.26]
+Dados Lidar (Raw): [0.0577688571111233, -0.19423494683743575, 0.26055799475046326]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2606
+   Diff Raw: 6.82 mm
+   Delta Z Final: 6.82 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [489.72929838710826, 182.92064081950093, 209.00905224953675, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 7.1562 ---
+  [Logic: Simple insert at slot 3]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765982024.344758233] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765982026.595166723] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765982027.692395948] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765982030.177236579] [Controller_CR3]: Mover para: Place in 'Slot 3'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765982032.868440354] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765982034.386341083] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.24, 4.24, 7.16, 0.0]
+[INFO] [1765982036.830595922] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765982091.032815959] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765982091.034086853] [robotic_sorter]: Start signal received.
+[INFO] [1765982091.035051519] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 36433 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765982693.346308470] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765982693.356689470] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765982701.059965028] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765982746.697159507] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765982746.698217726] [robotic_sorter]: Start signal received.
+[INFO] [1765982746.699120042] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765982750.961029173] [robotic_sorter]: LIDAR: Vol=1.22 | Offset=[-0.03, -0.22, 0.31]
+Dados Lidar (Raw): [-0.027454315977653132, -0.22356073061460113, 0.31046784741475]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3105
+   Diff Raw: -43.09 mm
+   Delta Z Final: -53.86 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [401.26097361252687, 165.7059280120275, 148.32723773156255, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.2247 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765982750.963419803] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765982753.682749946] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765982755.348120943] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765982757.808675306] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765982762.130941997] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765982765.105788364] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.22, 0.0, 0.0, 0.0]
+[INFO] [1765982767.584001848] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+^C
+Programa interrompido.
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 36511 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765983392.369729207] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765983392.380287806] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765983398.697711220] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765983705.922905619] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765983705.924292102] [robotic_sorter]: Start signal received.
+[INFO] [1765983705.925418571] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765983712.660700229] [robotic_sorter]: LIDAR: Vol=3.89 | Offset=[-0.11, 0.00, 0.26]
+Dados Lidar (Raw): [-0.11029880374314775, 0.002522551305383036, 0.26487212227861967]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2649
+   Diff Raw: 2.51 mm
+   Delta Z Final: 2.51 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [442.55718360409145, -71.51018138438518, 204.69492472138035, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 3.8896 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765983712.663227649] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765983715.298013865] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765983716.820276745] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765983719.291621138] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765983722.030110070] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765983723.526390534] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [3.89, 0.0, 0.0, 0.0]
+[INFO] [1765983726.056732673] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765983947.600082296] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765983947.601481900] [robotic_sorter]: Start signal received.
+[INFO] [1765983947.602513273] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765983950.408494489] [robotic_sorter]: LIDAR: Vol=7.31 | Offset=[-0.04, -0.16, 0.26]
+Dados Lidar (Raw): [-0.03536528048554825, -0.15993382064593567, 0.26237135357857966]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2624
+   Diff Raw: 5.01 mm
+   Delta Z Final: 5.01 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [426.2233323645853, 106.64792536091032, 207.19569342142034, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 7.3096 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765983950.410646767] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765983953.129874222] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765983954.670484201] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765983957.185353715] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765983960.050724787] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765983961.550097686] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [3.89, 7.31, 0.0, 0.0]
+[INFO] [1765983964.089533532] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765984012.693302881] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765984012.695912883] [robotic_sorter]: Start signal received.
+[INFO] [1765984012.697162230] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765984020.587152911] [robotic_sorter]: LIDAR: Vol=9.36 | Offset=[-0.15, 0.02, 0.17]
+Dados Lidar (Raw): [-0.15494549768448795, 0.020417579325387084, 0.1749950333312701]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.1750
+   Diff Raw: 92.38 mm
+   Delta Z Final: 92.38 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [412.83952646590404, -109.33107722181313, 294.57201366872994, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 9.3560 ---
+  [Logic: Simple insert at slot 3]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765984020.589301870] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765984022.930083639] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765984024.177645557] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765984026.782441147] [Controller_CR3]: Mover para: Place in 'Slot 3'
+[WARN] [1765984041.796263585] [Controller_CR3]: TIMEOUT: Robô não confirmou chegada.
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765984042.800711474] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[WARN] [1765984057.885962661] [Controller_CR3]: TIMEOUT: Robô não confirmou chegada.
+[INFO] [1765984057.887288219] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[WARN] [1765984072.917262256] [Controller_CR3]: TIMEOUT: Robô não confirmou chegada.
+========================================
+
+Estado Atual: Current Slots: [3.89, 7.31, 9.36, 0.0]
+[INFO] [1765984072.918736679] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 33515 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765984272.640399998] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765984272.651549983] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765984278.751629026] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 49273 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765984437.174539773] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765984437.184675925] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765984443.292306340] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765984608.190445513] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765984608.191950173] [robotic_sorter]: Start signal received.
+[INFO] [1765984608.193213217] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765984613.250133392] [robotic_sorter]: LIDAR: Vol=1.50 | Offset=[-0.09, -0.19, 0.30]
+Dados Lidar (Raw): [-0.0857957268905132, -0.18702838171352643, 0.2980829587769078]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2981
+   Diff Raw: -30.70 mm
+   Delta Z Final: -38.38 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [369.0020041199007, 104.89728034735025, 163.80834852886522, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.5028 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765984613.252650966] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 33221 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765984672.009355846] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765984673.026132487] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984674.030607272] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984675.034521446] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984676.038031913] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984677.042788464] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984678.048856824] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984679.054489623] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984680.059591210] [Controller_CR3]: Esperando serviço GetPose...
+[INFO] [1765984681.063647899] [Controller_CR3]: Esperando serviço GetPose...
+^CTraceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/__main__.py", line 71, in <module>
+    cli.main()
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/../debugpy/server/cli.py", line 508, in main
+    run()
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher/../../debugpy/../debugpy/server/cli.py", line 358, in run_file
+    runpy.run_path(target, run_name="__main__")
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 310, in run_path
+    return _run_module_code(code, init_globals, run_name, pkg_name=pkg_name, script_name=fname)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 127, in _run_module_code
+    _run_code(code, mod_globals, init_globals, mod_name, mod_spec, pkg_name, script_name)
+  File "/home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 118, in _run_code
+    exec(code, run_globals)
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py", line 262, in <module>
+    main()
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py", line 88, in main
+    controller_node = Controller_CR3()
+  File "/home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/Controller_CR3.py", line 32, in __init__
+    while not self.client_pose.wait_for_service(timeout_sec=1.0):
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/client.py", line 177, in wait_for_service
+    time.sleep(sleep_time)
+KeyboardInterrupt
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 39653 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765984697.636969905] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765984697.647928450] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 58831 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765984999.130412225] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765984999.140878869] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765985006.478723706] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765985017.111912769] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765985017.113308022] [robotic_sorter]: Start signal received.
+[INFO] [1765985017.114454809] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 46513 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765985224.616315316] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765985224.630269066] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765985231.158269471] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765985253.080944747] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765985253.082200096] [robotic_sorter]: Start signal received.
+[INFO] [1765985253.083254278] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765985303.400167730] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765985309.494372078] [robotic_sorter]: LIDAR: Vol=1.18 | Offset=[0.01, -0.15, 0.31]
+Dados Lidar (Raw): [0.012677765029800052, -0.14873413867056226, 0.3079863070964901]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3080
+   Diff Raw: -40.61 mm
+   Delta Z Final: -50.76 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [473.4296712437357, 120.97023901360441, 151.42916312938738, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.1757 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765985309.497933054] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765985311.946662063] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765985313.336627471] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765985315.882253994] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765985318.813898899] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765985320.594567028] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.18, 0.0, 0.0, 0.0]
+[INFO] [1765985323.052663154] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765985323.055089068] [robotic_sorter]: Start signal received.
+[INFO] [1765985323.056367571] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765985357.301556223] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765985394.078003422] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765985395.851460510] [robotic_sorter]: LIDAR: Vol=3.65 | Offset=[-0.04, -0.23, 0.27]
+Dados Lidar (Raw): [-0.03761772991692508, -0.23059779383640458, 0.2670233328461205]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2670
+   Diff Raw: 0.36 mm
+   Delta Z Final: 0.36 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [388.94066734103876, 166.7184965605105, 202.5437141538795, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 3.6503 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765985395.853572568] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765985398.496301628] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765985400.143163049] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765985402.619292006] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765985405.359944197] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765985406.926846441] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.18, 3.65, 0.0, 0.0]
+[INFO] [1765985409.367693311] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765985409.368927884] [robotic_sorter]: Start signal received.
+[INFO] [1765985409.370048697] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765985499.074810108] [robotic_sorter]: Recebido comando externo: Measure!
+^C
+Programa interrompido.
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 45671 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765988533.669516814] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765988533.679704479] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765988539.033978540] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765988589.085593558] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765988589.086956305] [robotic_sorter]: Start signal received.
+[INFO] [1765988589.088073965] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765988591.383507374] [robotic_sorter]: LIDAR: Vol=1.15 | Offset=[-0.03, -0.05, 0.31]
+Dados Lidar (Raw): [-0.03455446774207359, -0.05441907898039951, 0.31037721947720626]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3104
+   Diff Raw: -43.00 mm
+   Delta Z Final: -53.75 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [479.6828876309146, 15.674884976540952, 148.4405226534922, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.1522 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765988591.385744447] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765988593.834668016] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765988595.257377104] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765988597.809765141] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765988602.011139027] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765988605.010224825] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.15, 0.0, 0.0, 0.0]
+[INFO] [1765988607.499525120] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 35259 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765988708.474323296] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765988708.484122377] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765988716.679643432] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765988740.622833075] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765988740.624213966] [robotic_sorter]: Start signal received.
+[INFO] [1765988740.626251271] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765988748.112944639] [robotic_sorter]: LIDAR: Vol=1.28 | Offset=[-0.07, -0.05, 0.31]
+Dados Lidar (Raw): [-0.06912093460422637, -0.051253023814172634, 0.30590750813952877]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3059
+   Diff Raw: -38.53 mm
+   Delta Z Final: -48.16 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [451.3304767923307, -4.350232658270876, 154.02766182558906, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.2751 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765988748.115490177] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765988750.704020211] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765988752.264505548] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765988754.696722669] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765988757.766655955] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765988759.615953628] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.28, 0.0, 0.0, 0.0]
+[INFO] [1765988762.040322484] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 46181 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765988799.480913207] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765988799.491412008] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765988806.958705813] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765988816.295122229] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765988816.296893794] [robotic_sorter]: Start signal received.
+[INFO] [1765988816.298241498] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765988819.119026231] [robotic_sorter]: LIDAR: Vol=1.10 | Offset=[-0.07, -0.05, 0.31]
+Dados Lidar (Raw): [-0.07265151039617022, -0.05208903943712026, 0.31166002752843974]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3117
+   Diff Raw: -44.28 mm
+   Delta Z Final: -55.35 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [447.85490065504723, -5.391509786809479, 146.83701258945032, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.0966 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765988819.121499004] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765988821.697527284] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765988823.308887325] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765988825.732873191] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765988829.938073378] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765988832.895502594] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.1, 0.0, 0.0, 0.0]
+[INFO] [1765988835.358824980] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 43491 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765988932.086547765] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765988932.097012664] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765988938.367243298] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765988945.024427247] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765988945.025827676] [robotic_sorter]: Start signal received.
+[INFO] [1765988945.026915914] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765988957.844043204] [robotic_sorter]: LIDAR: Vol=1.25 | Offset=[-0.04, -0.04, 0.31]
+Dados Lidar (Raw): [-0.04216859518413498, -0.03972367904547407, 0.30891200712490485]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3089
+   Diff Raw: -41.53 mm
+   Delta Z Final: -51.92 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [480.43655980589995, -0.858768406907366, 150.27203809386896, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.2531 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765988957.846481044] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765988960.413348459] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765988961.868371208] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765988964.311618573] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765988967.382011720] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765988969.160410187] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.25, 0.0, 0.0, 0.0]
+[INFO] [1765988971.679835112] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765988996.863761340] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765988996.865155995] [robotic_sorter]: Start signal received.
+[INFO] [1765988996.866247265] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989003.227857294] [robotic_sorter]: LIDAR: Vol=4.20 | Offset=[-0.07, -0.03, 0.27]
+Dados Lidar (Raw): [-0.07233621737813627, -0.028220965962658155, 0.26674867854592876]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2667
+   Diff Raw: 0.63 mm
+   Delta Z Final: 0.63 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [460.06198915553153, -25.904221246070193, 202.81836845407125, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 4.1988 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989003.229895123] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765989005.781475709] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765989007.236063266] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765989009.673401884] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765989012.497480389] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765989013.987079945] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.25, 4.2, 0.0, 0.0]
+[INFO] [1765989016.489787710] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765989053.617525633] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765989053.618949014] [robotic_sorter]: Start signal received.
+[INFO] [1765989053.620022890] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989060.177385980] [robotic_sorter]: LIDAR: Vol=6.60 | Offset=[-0.06, -0.04, 0.26]
+Dados Lidar (Raw): [-0.06406772619364724, -0.04214463861468823, 0.26272596125630965]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2627
+   Diff Raw: 4.65 mm
+   Delta Z Final: 4.65 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [460.26087624625166, -9.711721423188997, 206.84108574369037, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 6.5989 ---
+  [Logic: Simple insert at slot 3]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989060.179598331] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+nero-del@nerodel-147:~/myScripts$  cd /home/nero-del/myScripts ; /usr/bin/env /bin/python3 /home/nero-del/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 40285 -- /home/nero-del/myScripts/Real_time/CR3_ARM/Leandro/code/box_organizer_final_v2.py 
+Deseja conectar ao robô? (s/n): s
+Iniciando ROS2...
+[INFO] [1765989163.496101094] [Controller_CR3]: Conectando serviços Dobot...
+[INFO] [1765989163.506092569] [Controller_CR3]: Controlador CR3 Pronto!
+Enter quando atingir pose inicial...
+>>> Indo para Posição de Medição...
+Robotic Sorter initialized. Slots: [0.0, 0.0, 0.0, 0.0]
+
+
+Estado Atual: Current Slots: [0.0, 0.0, 0.0, 0.0]
+[INFO] [1765989168.773297770] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765989201.018979957] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765989201.020306042] [robotic_sorter]: Start signal received.
+[INFO] [1765989201.021416383] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989212.490036969] [robotic_sorter]: LIDAR: Vol=1.30 | Offset=[-0.08, -0.05, 0.31]
+Dados Lidar (Raw): [-0.07954850934386022, -0.04788686142556914, 0.30835362626734963]
+   Direção: DESCIDA (Fator: 1.25)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.3084
+   Diff Raw: -40.97 mm
+   Delta Z Final: -51.22 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [443.9830133622487, -12.479202169882129, 150.97001416581298, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 1.2956 ---
+  [Logic: Simple insert at slot 1]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989212.492265567] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765989215.181088260] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765989216.864404475] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765989219.311569200] [Controller_CR3]: Mover para: Place in 'Slot 1'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765989222.265881070] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765989224.012856555] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.3, 0.0, 0.0, 0.0]
+[INFO] [1765989226.488211561] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765989248.475335457] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765989248.477034121] [robotic_sorter]: Start signal received.
+[INFO] [1765989248.478241547] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989259.891725598] [robotic_sorter]: LIDAR: Vol=4.35 | Offset=[-0.08, -0.03, 0.27]
+Dados Lidar (Raw): [-0.08194196502947985, -0.03144425139242277, 0.2668208343663236]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2668
+   Diff Raw: 0.56 mm
+   Delta Z Final: 0.56 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [450.13152495224296, -27.915648005917596, 202.74621263367644, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 4.3458 ---
+  [Logic: Simple insert at slot 2]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989259.893850225] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765989262.448085702] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765989263.903345260] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765989266.360424563] [Controller_CR3]: Mover para: Place in 'Slot 2'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765989269.170134620] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765989270.719109450] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.3, 4.35, 0.0, 0.0]
+[INFO] [1765989273.163466082] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765989302.291204220] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765989302.293179540] [robotic_sorter]: Start signal received.
+[INFO] [1765989302.294568597] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989305.742762302] [robotic_sorter]: LIDAR: Vol=6.63 | Offset=[-0.06, -0.03, 0.26]
+Dados Lidar (Raw): [-0.05908124771676686, -0.03250715764216754, 0.2649274478265093]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.2649
+   Diff Raw: 2.45 mm
+   Delta Z Final: 2.45 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [469.3980337689148, -15.564785535440876, 204.63959917349072, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 6.6280 ---
+  [Logic: Simple insert at slot 3]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989305.745195859] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765989308.205069519] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765989309.617319128] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765989312.075464330] [Controller_CR3]: Mover para: Place in 'Slot 3'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765989314.783308908] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765989316.337928611] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.3, 4.35, 6.63, 0.0]
+[INFO] [1765989318.822555751] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
+[INFO] [1765989347.626997783] [robotic_sorter]: Recebido comando externo: Measure!
+[INFO] [1765989347.628480909] [robotic_sorter]: Start signal received.
+[INFO] [1765989347.629664879] [robotic_sorter]: --- Aguardando dados do LIDAR (/volume_topic)... ---
+[INFO] [1765989354.659593926] [robotic_sorter]: LIDAR: Vol=10.27 | Offset=[-0.11, -0.03, 0.17]
+Dados Lidar (Raw): [-0.1125898871496079, -0.030524536576590072, 0.1731652299455776]
+   Direção: SUBIDA (Fator: 1)
+--- Ajuste de Altura Variável ---
+   Z Ref (10cm): 0.2674
+   Z Atual: 0.1732
+   Diff Raw: 94.21 mm
+   Delta Z Final: 94.21 mm
+--- Relatório de Cálculo ---
+   Alvo Final (Take Box): [424.0495032309214, -44.03610546072966, 296.4018170544224, -179.231705, -1.047668, -76.764702]
+--- Processing new box of size: 10.2658 ---
+  [Logic: Simple insert at slot 4]
+Gravando dados no log...
+  Executando sequência de movimentos...
+[INFO] [1765989354.661858225] [Controller_CR3]: Mover para: Go to 'Take Box' point (grip new box)
+    2. [AÇÃO] PEGAR CAIXA (Abrir)
+[INFO] [1765989356.967810634] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+[INFO] [1765989358.305792054] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+    >>> Chegou em POINT_ADJUST. Trigger 'start'...
+[INFO] [1765989360.792244738] [Controller_CR3]: Mover para: Place in 'Slot 4'
+    6. [AÇÃO] SOLTAR CAIXA (Fechar)
+[INFO] [1765989363.226141786] [Controller_CR3]: Mover para: Go to 'Adjust' point (above slots)
+[INFO] [1765989364.337064988] [Controller_CR3]: Mover para: Go to 'Measure' point (above new box)
+========================================
+
+Estado Atual: Current Slots: [1.3, 4.35, 6.63, 10.27]
+[INFO] [1765989366.836255511] [robotic_sorter]: --- Waiting for 'measure' command (or Press ENTER)... ---
